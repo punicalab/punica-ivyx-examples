@@ -32,4 +32,13 @@
   products, written for the examples. Any resemblance to a real shop is
   accidental.
 
+- **The robotics sites** (`examples/robotics-sites/`): `plant.json` is an
+  invented assembly hall, drawn for the example. The warehouse, the
+  bookstore and the house are not in this repository: `worlds/fetch.sh`
+  fetches AWS RoboMaker's Gazebo worlds
+  (`aws-robotics/aws-robomaker-small-warehouse-world` at `ee0af73`,
+  `aws-robomaker-bookstore-world` at `f5a2aaa`,
+  `aws-robomaker-small-house-world` at `ff9631c`, each under MIT-0) onto
+  your machine, and the site files are made from them there.
+
 Everything in this repository is under the MIT licence in `LICENSE`.
